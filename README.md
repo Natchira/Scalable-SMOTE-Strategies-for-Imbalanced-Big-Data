@@ -21,18 +21,18 @@ This study introduces **distributed SMOTE implementations** that leverage PySpar
 
 ## Results
 
-Experiments were conducted across varying data sizes and partition configurations:
+- Experiments were conducted across varying data sizes and partition configurations:
 
-Each method shows distinct strengths depending on scale and configuration
+- Each method shows distinct strengths depending on scale and configuration
 
-Hybrid SMOTE consistently demonstrates the best balance between classification metrics and runtime efficiency
+- Hybrid SMOTE consistently demonstrates the best balance between classification metrics and runtime efficiency
 
-All methods maintain computational efficiency through distributed processing
+- All methods maintain computational efficiency through distributed processing
 
 ## Key Insights
 
-Scalable oversampling is feasible in distributed environments without sacrificing model quality
+- Scalable oversampling is feasible in distributed environments without sacrificing model quality
 
-The choice of strategy depends on dataset size, partition structure, and latency requirements
+- The choice of strategy depends on dataset size, partition structure, and latency requirements
 
-Hybrid SMOTE provides the most robust and generalizable solution for real-world deployments
+- Hybrid SMOTE provides the most robust and generalizable solution for real-world deployments
