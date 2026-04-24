@@ -13,8 +13,26 @@ Traditional oversampling methods such as SMOTE are often limited by memory and c
 
 This study introduces **distributed SMOTE implementations** that leverage PySpark’s parallelism to generate synthetic samples efficiently:
 
-- **Global SMOTE:** Applies oversampling across the entire dataset globally.  
-- **Local SMOTE:** Performs oversampling within localized data partitions.  
-- **Hybrid SMOTE:** Combines the strengths of both local and global strategies to achieve balance and scalability.
+- **Global SMOTE:** Generates synthetic samples based on the entire minority class distribution  
+- **Local SMOTE:** Uses clustering and local interpolation to preserve structural information 
+- **Hybrid SMOTE:** Integrates both global and local techniques for a balance between accuracy and scalability
 
 ---
+
+## Results
+
+Experiments were conducted across varying data sizes and partition configurations:
+
+Each method shows distinct strengths depending on scale and configuration
+
+Hybrid SMOTE consistently demonstrates the best balance between classification metrics and runtime efficiency
+
+All methods maintain computational efficiency through distributed processing
+
+## Key Insights
+
+Scalable oversampling is feasible in distributed environments without sacrificing model quality
+
+The choice of strategy depends on dataset size, partition structure, and latency requirements
+
+Hybrid SMOTE provides the most robust and generalizable solution for real-world deployments
